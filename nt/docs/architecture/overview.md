@@ -35,5 +35,5 @@ NutriTrack проектируется как клиент-серверная с�
 
 - [Контекстная диаграмма Draw.io](./context-diagram)
 - [Event Storming](./event-storming)
-- [BPMN и decision table](./bpmn)
+- [BPMN и decision table](../requirements/use-cases.md#bpmn-и-decision-table)
 - [Хранение данных](./storage)
